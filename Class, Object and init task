@@ -1,0 +1,20 @@
+
+class Laptop:
+    def __init__(self, brand, processor, ram, storage):
+        self.brand = brand
+        self.processor = processor
+        self.ram = ram
+        self.storage = storage
+
+    def display(self):
+        print("Laptop Brand:", self.brand)
+        print("Processor:", self.processor)
+        print("RAM:", self.ram)
+        print("Storage:", self.storage)
+
+
+# Creating an object
+laptop1 = Laptop("Dell", "Intel i5", "8GB", "512GB SSD")
+
+# Displaying laptop details
+laptop1.display()
