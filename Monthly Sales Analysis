@@ -1,0 +1,38 @@
+Monthly Sales Analysis
+
+import matplotlib.pyplot as plt
+
+# Dataset
+months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun']
+sales = [25000, 30000, 22000, 40000, 35000, 50000]
+
+# Find highest sales
+max_sales = max(sales)
+max_index = sales.index(max_sales)
+best_month = months[max_index]
+
+# Line Chart
+plt.figure(figsize=(8, 5))
+plt.plot(months, sales, marker='o')
+
+plt.title('Monthly Sales Analysis - Line Chart')
+plt.xlabel('Month')
+plt.ylabel('Sales')
+plt.grid(True)
+
+plt.show()
+
+# Bar Chart
+plt.figure(figsize=(8, 5))
+plt.bar(months, sales)
+
+plt.title('Monthly Sales Analysis - Bar Chart')
+plt.xlabel('Month')
+plt.ylabel('Sales')
+plt.grid(axis='y')
+
+plt.show()
+
+# Display highest sales month
+print("Month with highest sales:", best_month)
+print("Highest Sales:", max_sales)
