@@ -1,0 +1,101 @@
+#Array Properties
+import numpy as np
+
+arr = np.array([10, 20, 30, 40, 50, 60,
+                70, 80, 90, 100, 110, 120])
+
+print("Array:", arr)
+print("Shape:", arr.shape)
+print("Size:", arr.size)
+print("Dimension:", arr.ndim)
+print("Data Type:", arr.dtype)
+
+
+#Reshaping an Array
+import numpy as np
+
+arr = np.arange(1, 25)
+
+print("Original Array:")
+print(arr)
+
+arr2d = arr.reshape(4, 6)
+
+print("2D Array:")
+print(arr2d)
+print("2D Shape:", arr2d.shape)
+
+arr3d = arr.reshape(2, 3, 4)
+
+print("3D Array:")
+print(arr3d)
+print("3D Shape:", arr3d.shape)
+
+
+#Array Indexing and Slicing
+import numpy as np
+
+arr = np.array([10, 20, 30, 40, 50, 60, 70, 80])
+
+print("First three elements:", arr[:3])
+
+print("Last three elements:", arr[-3:])
+
+print("Index 2 to 5:", arr[2:6])
+
+print("Even index positions:", arr[::2])
+
+
+#Mathematical Operations
+import numpy as np
+
+a = np.array([10, 20, 30, 40, 50])
+b = np.array([2, 4, 6, 8, 10])
+
+print("Addition:", a + b)
+
+print("Subtraction:", a - b)
+
+print("Multiplication:", a * b)
+
+print("Division:", a / b)
+
+print("Modulus:", a % b)
+
+
+#Statistical Operations
+import numpy as np
+
+sales = np.array([1200, 1500, 1800, 1100, 2000, 2500, 1700])
+
+print("Total Sales:", np.sum(sales))
+
+print("Average Sales:", np.mean(sales))
+
+print("Maximum Sales:", np.max(sales))
+
+print("Minimum Sales:", np.min(sales))
+
+print("Median Sales:", np.median(sales))
+
+print("Standard Deviation:", np.std(sales))
+
+
+#Conditional Filtering
+import numpy as np
+
+marks = np.array([45, 78, 32, 90, 65, 28, 85, 55, 95])
+
+print("Students scored above 60:")
+print(marks[marks > 60])
+
+print("Failed Students:")
+print(marks[marks < 40])
+
+print("Students scored above 80:")
+print(np.sum(marks > 80))
+
+marks[marks < 40] = 40
+
+print("Updated Marks:")
+print(marks)
